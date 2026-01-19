@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraStep - Energía a Cada Paso</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Partículas de fondo -->
+    <div class="particles" id="particles"></div>
+    
+    <!-- Header con efecto glassmorphism -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <div class="logo-icon">⚡</div>
+                <span class="logo-text">AuraStep</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#tecnologia" class="nav-link">Tecnología</a></li>
+                <li><a href="#productos" class="nav-link">Productos</a></li>
+                <li><a href="#beneficios" class="nav-link">Beneficios</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Energía en</span>
+                <span class="title-line highlight">Cada Paso</span>
+            </h1>
+            <p class="hero-subtitle">Transforma el movimiento en electricidad con tecnología piezoeléctrica de vanguardia</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="document.getElementById('productos').scrollIntoView({behavior: 'smooth'})">
+                    Ver Productos
+                    <span class="btn-icon">→</span>
+                </button>
+                <button class="btn btn-secondary" onclick="document.getElementById('tecnologia').scrollIntoView({behavior: 'smooth'})">
+                    Conoce Más
+                </button>
+            </div>
+            
+            <!-- Grid de pasos animado -->
+            <div class="step-grid" id="stepGrid"></div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Sección de Tecnología -->
+    <section class="technology" id="tecnologia">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Innovación Sostenible</span>
+                <h2 class="section-title">Tecnología Piezoeléctrica</h2>
+                <p class="section-description">Convierte la energía mecánica de tus pasos en electricidad limpia y renovable</p>
+            </div>
+
+            <div class="tech-content">
+                <div class="tech-visual">
+                    <div class="piezo-demo" id="piezoDemo">
+                        <div class="piezo-layer layer-1"></div>
+                        <div class="piezo-layer layer-2"></div>
+                        <div class="piezo-layer layer-3"></div>
+                        <div class="energy-pulse"></div>
+                        <div class="step-indicator">👟</div>
+                    </div>
+                </div>
+
+                <div class="tech-info">
+                    <div class="info-card">
+                        <div class="info-icon">🔋</div>
+                        <h3>Genera Energía</h3>
+                        <p>Cada paso genera entre 5-7 vatios de electricidad limpia y renovable</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">♻️</div>
+                        <h3>100% Sustentable</h3>
+                        <p>Sin emisiones de carbono. Energía producida por el movimiento humano natural</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">⚙️</div>
+                        <h3>Fácil Instalación</h3>
+                        <p>Compatible con cualquier superficie. Instalación rápida y sin mantenimiento</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">💡</div>
+                        <h3>Aplicaciones Múltiples</h3>
+                        <p>Ideal para centros comerciales, estaciones, gimnasios, oficinas y espacios públicos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Productos -->
+    <section class="products" id="productos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Catálogo</span>
+                <h2 class="section-title">Nuestros Productos</h2>
+                <p class="section-description">Soluciones piezoeléctricas para cada necesidad</p>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card" data-product="basic">
+                    <div class="product-badge">Más Popular</div>
+                    <div class="product-image">
+                        <div class="product-tile basic-tile"></div>
+                    </div>
+                    <h3 class="product-name">AuraStep Basic</h3>
+                    <p class="product-description">Baldosa piezoeléctrica estándar, perfecta para áreas de tráfico moderado</p>
+                    <ul class="product-features">
+                        <li>✓ 5W por paso</li>
+                        <li>✓ 30x30 cm</li>
+                        <li>✓ Hasta 1 millón de pasos</li>
+                        <li>✓ Garantía 3 años</li>
+                    </ul>
+                    <div class="product-price">$1,200 MXN</div>
+                    <button class="btn btn-product">Solicitar Cotización</button>
+                </div>                
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Beneficios -->
+    <section class="benefits" id="beneficios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">¿Por qué AuraStep?</span>
+                <h2 class="section-title">Beneficios Comprobados</h2>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-number">01</div>
+                    <h3>Ahorro Energético</h3>
+                    <p>Reduce hasta un 30% tu consumo eléctrico en áreas de alto tráfico</p>
+                    <div class="benefit-bar">
+                        <div class="benefit-fill" style="width: 85%"></div>
+                    </div>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-number">02</div>
+                    <h3>ROI Rápido</h3>
+                    <p>Recupera tu inversión en 2-3 años dependiendo del tráfico</p>
+                    <div class="benefit-bar">
+                        <div class="benefit-fill" style="width: 75%"></div>
+                    </div>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-number">03</div>
+                    <h3>Impacto Ambiental</h3>
+                    <p>Cada baldosa evita la emisión de 200kg de CO₂ al año</p>
+                    <div class="benefit-bar">
+                        <div class="benefit-fill" style="width: 90%"></div>
+                    </div>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-number">04</div>
+                    <h3>Imagen Corporativa</h3>
+                    <p>Demuestra tu compromiso con la sostenibilidad y la innovación</p>
+                    <div class="benefit-bar">
+                        <div class="benefit-fill" style="width: 95%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-section">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="1500">0</div>
+                    <div class="stat-label">Baldosas Instaladas</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="250">0</div>
+                    <div class="stat-label">kWh Generados Diarios</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Toneladas CO₂ Evitadas</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">% Satisfacción</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>¿Listo para dar el paso?</h2>
+                    <p>Contáctanos y descubre cómo AuraStep puede transformar tu espacio en una fuente de energía renovable</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">📧</div>
+                            <div class="method-info">
+                                <strong>Email</strong>
+                                <p>faro_drive.02@gmail</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">📱</div>
+                            <div class="method-info">
+                                <strong>Teléfono</strong>
+                                <p>+52 712 278 4838</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">📍</div>
+                            <div class="method-info">
+                                <strong>Ubicación</strong>
+                                <p>Atlacomulco, México</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" name="nombre" class="form-input" placeholder="Nombre completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" class="form-input" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="telefono" class="form-input" placeholder="Teléfono">
+                        </div>
+                        <div class="form-group">
+                            <select name="tipoProyecto" class="form-input" required>
+                                <option value="">Tipo de proyecto</option>
+                                <option value="comercial">Comercial</option>
+                                <option value="industrial">Industrial</option>
+                                <option value="residencial">Residencial</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="mensaje" class="form-input" rows="4" placeholder="Cuéntanos sobre tu proyecto" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            Enviar Mensaje
+                            <span class="btn-icon">→</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <div class="logo-icon">⚡</div>
+                        <span class="logo-text">AuraStep</span>
+                    </div>
+                    <p class="footer-description">Transformando el movimiento en energía sustentable</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Productos</h4>
+                    <ul>
+                        <li><a href="#productos">AuraStep Basic</a></li>
+                        <li><a href="#productos">AuraStep Pro</a></li>
+                        <li><a href="#productos">AuraStep Industrial</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="#tecnologia">Tecnología</a></li>
+                        <li><a href="#beneficios">Beneficios</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                        <li><a href="terminos.html">Términos y Condiciones</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 AuraStep. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
